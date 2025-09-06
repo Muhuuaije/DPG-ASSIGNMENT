@@ -1,0 +1,140 @@
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #923762;
+}
+
+/* Container like your template */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+  gap: 40px;
+}
+
+/* Gradient box (Form + Output sections) */
+.form-box, .output-box {
+  flex: 1;
+  background: linear-gradient(135deg, #FFB6C1, #C7D3E8);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3a3535;
+}
+
+/* Form fields */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #ffe082;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ffd54f;
+}
+
+.error {
+  font-size: 0.8em;
+  color: #ffebee;
+}
+
+/* Output side */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: flex-start;
+}
+
+.card-person {
+  background: #fff;
+  color: #333;
+  border-radius: 12px;
+  padding: 15px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.card-person img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: #FFB6C1;
+  padding: 4px 8px;
+  margin: 2px;
+  border-radius: 8px;
+  font-size: 0.75em;
+}
+
+.remove-btn {
+  background: #ef5350;
+  color: #ffffff;
+  border: none;
+  padding: 6px 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.remove-btn:hover {
+  background: #c62828;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #94305e;
+  color: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #802b6a;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #f0f0f0;
+}

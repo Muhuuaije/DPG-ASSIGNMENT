@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 4 – Profile Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left side: Registration Form -->
+    <div class="form-box">
+      <h2>Profile Registration</h2>
+      <form id="regForm" novalidate>
+        <input type="text" id="first" placeholder="First Name *" required>
+        <small id="err-first" class="error"></small>
+
+        <input type="text" id="last" placeholder="Last Name *" required>
+        <small id="err-last" class="error"></small>
+
+        <input type="email" id="email" placeholder="Email *" required>
+        <small id="err-email" class="error"></small>
+
+        <input type="text" id="programme" placeholder="Programme *" required>
+        <small id="err-prog" class="error"></small>
+
+        <div class="radio-group">
+          <label><input type="radio" name="year" value="1"> Year 1</label>
+          <label><input type="radio" name="year" value="2"> Year 2</label>
+          <label><input type="radio" name="year" value="3"> Year 3</label>
+        </div>
+        <small id="err-year" class="error"></small>
+
+        <input type="text" id="interests" placeholder="Interests (comma-separated)">
+        <!-- Profile Cards -->
+    <section>
+      <h2>Profile Cards</h2>
+      <div id="cards" class="cards"></div>
+    </section>
+        
+        <button type="submit" class="btn">Create Profile</button>
+        <div id="live" class="sr" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <!-- Right side: Output -->
+    <div class="output-box">
+      <h2>Profiles</h2>
+      <div id="cards" class="cards"></div>
+
+      <h2>Summary Table</h2>
+      <table id="summary">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Programme</th>
+            <th>Year</th>
+            <th>Interests</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
